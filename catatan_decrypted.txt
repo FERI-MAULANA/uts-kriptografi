@@ -1,0 +1,5 @@
+Ini adalah catatan pribadi saya yang berisi informasi penting.
+File ini sengaja dibuat untuk menguji program enkripsi AES yang saya buat.
+Nama  : Feri Maulana
+Absen : 5
+Harapannya setelah dienkripsi, isi file ini tidak bisa dibaca tanpa password yang benar.

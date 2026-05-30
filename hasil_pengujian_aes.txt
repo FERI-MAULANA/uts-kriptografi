@@ -1,0 +1,29 @@
+==============================
+ Hasil Pengujian Program AES
+==============================
+
+Perintah enkripsi:
+  python uts_aes_file_encryptor.py encrypt --input catatan.txt --password FeriAES2026
+
+Output:
+  Enkripsi berhasil.
+  Input  : catatan.txt (258 bytes)
+  Output : catatan.txt.enc (306 bytes)
+
+------------------------------
+
+Perintah dekripsi:
+  python uts_aes_file_encryptor.py decrypt --input catatan.txt.enc --password FeriAES2026 --output catatan_decrypted.txt
+
+Output:
+  Dekripsi berhasil.
+  Input  : catatan.txt.enc (306 bytes)
+  Output : catatan_decrypted.txt (258 bytes)
+
+------------------------------
+
+Catatan:
+- Selisih ukuran file .enc vs asli = 48 bytes
+  (salt 16 bytes + nonce 16 bytes + tag autentikasi 16 bytes)
+- Isi catatan_decrypted.txt sama persis dengan catatan.txt (258 bytes)
+- Proses enkripsi dan dekripsi berhasil tanpa error
